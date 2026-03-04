@@ -1,0 +1,22 @@
+<body class="flex flex-col items-center justify-center min-h-screen text-center p-6">
+    <h1 class="text-6xl font-romantic text-pink-500 mb-8">Sappu, I have a question...</h1>
+    <h2 class="text-3xl mb-12 italic">"Will you spend the rest of your life making me the luckiest man? Will you marry me?"</h2>
+    
+    <div class="flex flex-col md:flex-row gap-8">
+        <button onclick="sayYes()" class="bg-pink-600 px-12 py-4 rounded-full text-2xl font-bold shadow-lg">
+            YES! ❤️
+        </button>
+        <button id="no-btn" onmouseover="moveNo()" class="bg-gray-500 px-12 py-4 rounded-full text-2xl font-bold opacity-50">
+            NO 💔
+        </button>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script>
+        function sayYes() {
+            confetti({ particleCount: 300, spread: 100, origin: { y: 0.6 } });
+            alert("You said YES! I love you forever, Sappu! ❤️💍");
+        }
+    </script>
+</body>

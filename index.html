@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Sappu ❤️</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body class="flex items-center justify-center min-h-screen">
+    
+    <div id="password-screen" class="card-glass p-10 text-center z-50 w-80">
+        <h2 class="font-romantic text-3xl mb-4">Secret Code?</h2>
+        <input type="password" id="pass" class="w-full p-2 rounded bg-white/20 border border-pink-500 mb-4 text-center outline-none">
+        <button onclick="checkPass()" class="bg-pink-600 px-6 py-2 rounded-full text-white">Open My Heart</button>
+    </div>
+
+    <div id="main-content" class="hidden text-center animate__animated animate__fadeIn">
+        <h1 class="text-7xl md:text-9xl font-romantic text-pink-500">Happy Birthday Sappu💖</h1>
+        <p class="mt-4 text-xl tracking-widest uppercase">My Wife,My Soulmate,My Universe, My Everything💖</p>
+    </div>
+
+    <div class="controls">
+        <button class="btn-circle" onclick="toggleTheme()">🌓</button>
+        <button class="btn-circle" onclick="toggleMusic()" id="music-icon">🎵</button>
+    </div>
+
+    <nav class="nav-bar card-glass">
+        <a href="index.html">🏠</a>
+        <a href="about.html">💖</a>
+        <a href="gallery.html">📸</a>
+        <a href="message.html">💌</a>
+        <a href="proposal.html">💍</a>
+    </nav>
+
+    <script src="js/main.js"></script>
+    <script>
+        function checkPass() {
+            if(document.getElementById('pass').value.toLowerCase() === 'myprincess') {
+                document.getElementById('password-screen').style.display = 'none';
+                document.getElementById('main-content').classList.remove('hidden');
+                toggleMusic();
+            }
+        }
+    </script>
+</body>
+</html>
